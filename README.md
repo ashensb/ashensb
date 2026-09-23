@@ -3,11 +3,9 @@
 
 <p align="center"> <img src="https://komarev.com/ghpvc/?username=ashensb&label=Profile%20views&color=0e75b6&style=flat" alt="ashensb" /> </p>
 
-- 🔭 I’m currently working on **MERN Project with deployment**
+- 🔭 I’m currently working on **PHP Laravel and MERN stack **
 
-- 🌱 I’m currently learning **Docker,Kubernetes and Jenkins**
-
-- 💬 Ask me about **react , express and MongoDB**
+- 💬 Ask me about **react , express and MongoDB , Mysql**
 
 - 📫 How to reach me **ashennsandeepa@gmail.com**
 
